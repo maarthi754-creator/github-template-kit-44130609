@@ -1,33 +1,34 @@
-# Email / Invoice Data Extraction
+# Invoice Email Data Extraction
 
-## Project Description
+## Project Overview
 This project extracts important information from invoice emails using Python and Streamlit.
 
-## Features
-- Five sample invoice emails
-- Customer name extraction
-- Payment amount extraction
-- Invoice date extraction
-- Automatic result storage in log.md
-- Streamlit user interface
+## Objective
+To automatically extract:
+- Customer Name
+- Payment Amount
+- Invoice Date
 
 ## Technologies Used
 - Python
 - Streamlit
 - Regular Expressions
-- Markdown
+- VS Code
 
-## How to Run
+## Features
+1. Accepts one invoice email at a time.
+2. Extracts customer name, payment and date.
+3. Displays extraction results instantly.
+4. Saves extracted information in log.md.
 
-Install Streamlit:
+## Sample Testing
+Five sample invoice emails were tested successfully.
 
-pip install streamlit
+## Output
+The application successfully extracted customer names, payment amounts and invoice dates.
 
-Run the application:
+## Screenshot
+Add your Streamlit application screenshot here.
 
-streamlit run app.py
-
-## Project Files
-- app.py – Main Python application
-- log.md – Extraction results
-- README.md – Project documentation
+## Conclusion
+This project demonstrates how Python and Streamlit can be used to automate invoice email data extraction.
