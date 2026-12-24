@@ -1,10 +1,4 @@
-<<<<<<< HEAD
-groq
-python-dotenv
-pandas
-=======
-groq
-python-dotenv
-pandas
->>>>>>> 963a58219b54bd7c82f41ac0a08dc84f80f9d890
 streamlit
+pandas
+groq
+python-dotenv
