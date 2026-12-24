@@ -1,34 +1,32 @@
-# Invoice Email Data Extraction
+# AI-Assisted Coding
 
 ## Project Overview
-This project extracts important information from invoice emails using Python and Streamlit.
+This section documents how AI tools helped me write, understand, debug, and improve Python code.
 
-## Objective
-To automatically extract:
-- Customer Name
-- Payment Amount
-- Invoice Date
+## Bug Identification
 
-## Technologies Used
-- Python
-- Streamlit
-- Regular Expressions
-- VS Code
+**Problem:**  
+The Streamlit application failed to run because Git merge-conflict markers were accidentally left inside the Python source code.
 
-## Features
-1. Accepts one invoice email at a time.
-2. Extracts customer name, payment and date.
-3. Displays extraction results instantly.
-4. Saves extracted information in log.md.
+**Error:**  
+SyntaxError caused by invalid conflict-marker text.
 
-## Sample Testing
-Five sample invoice emails were tested successfully.
+## AI-Assisted Solution
 
-## Output
-The application successfully extracted customer names, payment amounts and invoice dates.
+I used ChatGPT to:
+1. Understand the syntax error.
+2. Identify the unwanted conflict-marker text.
+3. Replace the affected code with a clean version.
+4. Review the corrected code.
+5. Deploy the updated application using Streamlit Community Cloud.
 
-## Screenshot
-Add your Streamlit application screenshot here.
+## Verification
 
-## Conclusion
-This project demonstrates how Python and Streamlit can be used to automate invoice email data extraction.
+- Confirmed that the Streamlit application opened successfully.
+- Tested the feedback input feature.
+- Generated an AI-powered feedback summary.
+- Confirmed that the Groq API connection worked after updating the API key.
+
+## Learning Outcome
+
+I learned how to identify syntax errors, resolve Git merge conflicts, use AI for debugging, and verify a deployed Python application.
