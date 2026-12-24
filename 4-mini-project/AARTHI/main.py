@@ -1,25 +1,90 @@
-<<<<<<< HEAD
-
+import streamlit as st
+import pandas as pd
 from summarizer import summarize_feedback
 
-feedback = "The teaching is good, but practical sessions should be improved."
+st.set_page_config(
+    page_title="Course Feedback Summarizer",
+    page_icon="📚",
+    layout="centered"
+)
 
-print("Connecting to Groq AI...")
+st.title("📚 Course Feedback Summarizer")
 
-result = summarize_feedback(feedback)
+st.write(
+    "Upload student feedback or paste comments "
+    "to generate an AI-powered summary."
+)
 
-print("\nAI Feedback Summary:")
-print(result)
-=======
+option = st.radio(
+    "Choose your input method:",
+    ["Paste Feedback", "Upload CSV"]
+)
 
-from summarizer import summarize_feedback
+feedback = ""
 
-feedback = "The teaching is good, but practical sessions should be improved."
+if option == "Paste Feedback":
 
-print("Connecting to Groq AI...")
+    feedback = st.text_area(
+        "Enter student feedback:",
+        height=200
+    )
 
-result = summarize_feedback(feedback)
+else:
 
-print("\nAI Feedback Summary:")
-print(result)
->>>>>>> 963a58219b54bd7c82f41ac0a08dc84f80f9d890
+    uploaded_file = st.file_uploader(
+        "Upload your feedback CSV file",
+        type=["csv"]
+    )
+
+    if uploaded_file is not None:
+
+        try:
+            df = pd.read_csv(uploaded_file)
+
+            st.write("Uploaded Feedback Data:")
+            st.dataframe(df)
+
+            columns = df.select_dtypes(
+                include=["object"]
+            ).columns.tolist()
+
+            if columns:
+
+                column = st.selectbox(
+                    "Select the feedback column:",
+                    columns
+                )
+
+                feedback = "\n".join(
+                    df[column].dropna().astype(str)
+                )
+
+            else:
+                st.warning(
+                    "No text column found in the CSV."
+                )
+
+        except Exception as error:
+            st.error(f"Error reading CSV: {error}")
+
+
+if st.button("Generate AI Summary"):
+
+    if feedback.strip():
+
+        with st.spinner("Analyzing feedback..."):
+
+            result = summarize_feedback(feedback)
+
+        st.subheader("AI Feedback Summary")
+        st.write(result)
+
+        st.download_button(
+            "Download Summary",
+            result,
+            file_name="feedback_summary.txt"
+        )
+
+    else:
+
+        st.warning("Please provide feedback first.")
