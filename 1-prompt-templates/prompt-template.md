@@ -1,38 +1,55 @@
-# Prompt 01: <short title>
+# Prompt Engineering Portfolio
 
-**Task:** what I wanted the AI to do
+## Prompt 1 – Email Writing
 
-## Weak prompt (before)
-```
-paste the original prompt here
-```
+**Before:**  
+Write an email to my professor.
 
-## Improved prompt (after)
-```
-ROLE:
-TASK:
-CONTEXT:
-INSTRUCTIONS / CONSTRAINTS:
-FORMAT / AUDIENCE / TONE:
-```
+**After:**  
+Write a polite and professional email to my professor requesting an extension for an assignment. Keep it concise and use simple, respectful language.
 
-## Scores (1 to 5)
-| Tool | Version | Relevance | Format | Tone | Accuracy |
-|------|---------|-----------|--------|------|----------|
-| ChatGPT | before |  |  |  |  |
-| ChatGPT | after |  |  |  |  |
-| Gemini | before |  |  |  |  |
-| Gemini | after |  |  |  |  |
-| Claude | before |  |  |  |  |
-| Claude | after |  |  |  |  |
-| Copilot | before |  |  |  |  |
-| Copilot | after |  |  |  |  |
+**Output Quality Score:** 9/10
 
-## Failure observed
+## Prompt 2 – Summarization
 
-## Change made
+**Before:**  
+Summarize this text.
 
-## Result after change
-Improved / No change / Worse
+**After:**  
+Summarize the given text into five clear bullet points. Include the main ideas and important facts. Use simple English and avoid unnecessary details.
 
-## Honest conclusion
+**Output Quality Score:** 9/10
+
+## Prompt 3 – Python Coding
+
+**Before:**  
+Write Python code for a calculator.
+
+**After:**  
+Write a beginner-friendly Python calculator program that performs addition, subtraction, multiplication, and division. Include input validation, clear variable names, and comments explaining the code.
+
+**Output Quality Score:** 9/10
+
+## Prompt 4 – Study Assistance
+
+**Before:**  
+Explain electronics.
+
+**After:**  
+Act as an electronics tutor. Explain the working principle of a diode in simple English. Include its purpose, basic working, and one practical application.
+
+**Output Quality Score:** 9/10
+
+## Prompt 5 – Project Planning
+
+**Before:**  
+Give me a project idea.
+
+**After:**  
+Suggest a beginner-friendly engineering project using Python and electronics. Include the objective, components or tools required, implementation steps, and expected outcome.
+
+**Output Quality Score:** 9/10
+
+## Reflection
+
+Improving prompts with clear instructions, context, and expected output formats helped make AI responses more relevant, organized, and useful.
